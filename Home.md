@@ -1,1 +1,4 @@
-Welcome to the neourbawiki wiki!
+Welcome to NeoUrba!
+
+Thanks to the playtesters:
+* Aqueuse
