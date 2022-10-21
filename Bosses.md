@@ -17,3 +17,12 @@ Jonas is a multiple-phase boss accessible by visiting the menu and selecting "JO
 ***
 
 # Story-relevant Bosses
+
+## Urmom
+Urmom is a single-phase boss encountered in the first map of Chapter 1(E1M1). Despite its name, Urmom is a real boss. It currently uses the Former Human texture from Freedoom.
+
+### Trivia:
+* The boss' name used to be Hugo.
+
+### Images
+![image](https://user-images.githubusercontent.com/74744603/197235666-d8f9af0f-907a-441a-b6da-d206d858b16b.png)
