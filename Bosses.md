@@ -9,6 +9,8 @@ Jonas is a multiple-phase boss accessible by visiting the menu and selecting "JO
 
 ### Trivia:
 * Jonas is inspired by Aqueuse's son, Jonas.
+
+### Images
 ![image](https://user-images.githubusercontent.com/74744603/197234031-9753ef22-daad-4e06-8246-3f98475ed228.png)
 
 
